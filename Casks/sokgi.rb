@@ -1,17 +1,15 @@
 cask "sokgi" do
-  arch arm: "aarch64", intel: "x64"
+  version "2.0.0"
+  sha256 "b8f71a067783721cb481a2123468264529ad271704b4106362eea63feccc7f81"
 
-  version "1.2.0"
-  sha256 arm:   "ae27075559fdd0d310564c659c146a27e999cb085158edb5ee793d7ee0b00d32",
-         intel: "b0020f7933918f4ae954b6c4896b028f16480a5890c0e442925c1b853ef2426a"
-
-  url "https://github.com/joeypaak/sokgi/releases/download/v#{version}/Sokgi_#{version}_#{arch}.dmg"
+  url "https://github.com/joeypaak/sokgi/releases/download/v#{version}/Sokgi_#{version}_aarch64.dmg"
   name "Sokgi"
   desc "Local-first live transcription"
   homepage "https://sokgi.paak.sh"
 
   # The app updates itself; brew leaves it alone unless run with --greedy.
   auto_updates true
+  depends_on arch: :arm64
   depends_on macos: ">= :ventura"
 
   app "Sokgi.app"
@@ -24,8 +22,8 @@ cask "sokgi" do
   end
 
   zap trash: [
-    "~/Library/Application Support/com.sokgi.app",
-    "~/Library/Caches/com.sokgi.app",
-    "~/Library/WebKit/com.sokgi.app",
+    "~/Library/Application Support/sh.paak.sokgi",
+    "~/Library/Caches/sh.paak.sokgi",
+    "~/Library/WebKit/sh.paak.sokgi",
   ]
 end
