@@ -1,6 +1,6 @@
 cask "sokgi" do
-  version "2.1.1"
-  sha256 "1b89a8ea92d569d2297ee42c9b7b5a5a166e27e2bb024cdd910d6923656c709a"
+  version "2.2.0"
+  sha256 "b163ec25d88d70e9c17e67e86220d7620159b491dd63183448d9ccd4e9308f6a"
 
   url "https://github.com/joeypaak/sokgi/releases/download/v#{version}/Sokgi_#{version}_aarch64.dmg"
   name "Sokgi"
